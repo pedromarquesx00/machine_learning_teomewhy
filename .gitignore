@@ -1,5 +1,5 @@
 *.json
-.vscode
+*.vscode
 *.csv
 *.xlsx
 *.parquet
